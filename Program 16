@@ -1,0 +1,4 @@
+class Solution:
+    def isPalindrome(self, s):
+        # Check if the string is the same forwards and backwards
+        return s == s[::-1]
